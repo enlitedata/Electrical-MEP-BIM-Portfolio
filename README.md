@@ -1,4 +1,4 @@
-Electrical MEP BIM Portfolio (IFC4 | Revit & Navisworks Workflows)
+# Electrical MEP BIM Portfolio (IFC4 | Revit & Navisworks Workflows)
 
 Welcome to my Electrical MEP Building Information Modeling (BIM) portfolio.
 Led by Suresh Manda (M.Tech in Electrical Power Engineering | 6.5+ Years of Enterprise 2D/3D Spatial Modeling & QA/QC Experience), this repository showcases practical 3D electrical system modeling, code-compliant equipment clearances, overhead cable management routing, and multi-discipline structural clash coordination.
