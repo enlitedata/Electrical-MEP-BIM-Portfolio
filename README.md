@@ -1,26 +1,16 @@
-Electrical MEP BIM Modeling & Structural Clash Coordination (IFC4)
+Electrical MEP BIM Portfolio (IFC4 | Revit & Navisworks Workflows)
 
+Welcome to my Electrical MEP Building Information Modeling (BIM) portfolio.
+Led by Suresh Manda (M.Tech in Electrical Power Engineering | 6.5+ Years of Enterprise 2D/3D Spatial Modeling & QA/QC Experience), this repository showcases practical 3D electrical system modeling, code-compliant equipment clearances, overhead cable management routing, and multi-discipline structural clash coordination.
 
-1. Engineering Objective
+Core Focus Areas
 
-Develop an intelligent IFC4 Building Information Model (BIM) for a commercial low-voltage (415V) Electrical Room, establishing ergonomic equipment clearances, overhead cable tray routing, and automated hard-clash detection & resolution against structural framing.
+• 3D Electrical Equipment & Panel Modeling (IFC4 / Revit MEP): Placement and schema classification of Main Switchboards (MDB), Sub-Distribution Boards (DB), and power distribution assets aligned with IEC 60364 and NEC 110.26 working clearances.
+• Cable Tray & Conduit Routing: Parametric routing of perforated/ladder cable trays and vertical risers with proper bending radii, elevation offsets, and separation from HVAC/ELV services.
+• Multi-Discipline Clash Detection & Resolution (Navisworks Logic): Identifying hard clashes and clearance violations against architectural/structural framing (IfcBeam, IfcSlab, IfcWall) and executing documented engineering offsets.
+• Spatial & BIM Quality Assurance (QA/QC): Applying enterprise 3D coordinate accuracy, metadata validation, and standardized LOD 300–350 modeling workflows.
 
-2. Visual Result & IFC4 Hierarchy
+Tools & Standards
 
-
-3. Scope & Technical Specifications
-
-• BIM Standard & Tools: IFC4 Schema authored in BonsaiBIM (BlenderBIM) using metric coordinates (Z = 0.0 m Finished Floor Level).
-• Electrical Equipment (IfcElectricDistributionBoard):
-	• MDB-01_415V_400A (SWITCHBOARD): 1200 × 400 × 1800 mm floor/plinth-mounted main board with 1.2 m front & side maintenance access (IEC 60364 / NEC 110.26).
-	• DB-01_100A (DISTRIBUTIONBOARD): 600 × 250 × 900 mm wall-mounted sub-panel centered at Z = 1.40 m ergonomic breaker reach height.
-• Cable Management (IfcCableCarrierSegment):
-	• CT-01_Overhead_300x100: 300 × 100 mm perforated overhead cable tray spanning 5.5 m from MDB-01 to DB-01.
-	• CT-02_Riser_Drop_DB01: Vertical cable tray drop connecting the overhead route cleanly into DB-01.
-
-4. Clash Detection & Resolution Log (Navisworks Workflow)
-
-
-Clash ID	Clashing Elements	Clash Type	Initial Condition	Engineering Resolution	Final Clearance
-CL-01
-	CT-01_Overhead_300x100 vs. STR_Beam_01 (IfcBeam)	Hard Clash	Cable tray routed at Z = 2.80 m intersected the 350 × 400 mm structural beam (soffit at Z = 2.60 m).	Lowered overhead cable tray elevation to Z = 2.45 m and adjusted vertical riser CT-02 (Z = 2.17 m) to preserve continuity.	150 mm clear gap below beam soffit & 2.40 m headroom above floor.
+• BIM Authoring & Inspection: BonsaiBIM (BlenderBIM), Autodesk Revit MEP, Navisworks Manage
+• Data & Engineering Standards: IFC4 OpenBIM Schema, IEC 60364, NEC 110.26 / 392, LOD 300–350
